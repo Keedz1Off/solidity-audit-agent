@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1500" viewBox="0 0 2100 1500" role="img" aria-labelledby="title desc">
+<title id="title">Boundary matrix graph</title>
+<desc id="desc">Repository-backed groups and their checks. Colors identify groups, not pass or fail.</desc>
+<rect width="100%" height="100%" fill="#0e1726"/>
+<text x="70" y="42" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">Solidity Audit Agent / Boundary graph</text>
+<text x="73" y="110" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">4 groups  /  10 required fields  /  source 208bcda419</text>
+<circle cx="1015" cy="213" r="12" fill="#8da0bd" stroke="#8da0bd" stroke-width="2"/>
+<text x="1015" y="170" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">SOURCE INDEX</text>
+<path d="M 1015 213 Q 817.5 360.25 690 507.5" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 1015 213 Q 1202.5 360.25 1320 507.5" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 1015 213 Q 817.5 629.0 690 1045.0" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 1015 213 Q 1202.5 629.0 1320 1045.0" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 690 507.5 Q 345.0 445.0 110 382.5" fill="none" stroke="#60c9eb" stroke-width="1"/>
+<path d="M 690 507.5 Q 345.0 507.5 110 507.5" fill="none" stroke="#60c9eb" stroke-width="1"/>
+<path d="M 690 507.5 Q 345.0 570.0 110 632.5" fill="none" stroke="#60c9eb" stroke-width="1"/>
+<path d="M 1320 507.5 Q 1467.5 507.5 1505 507.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
+<path d="M 690 1045.0 Q 345.0 951.25 110 857.5" fill="none" stroke="#f0bc78" stroke-width="1"/>
+<path d="M 690 1045.0 Q 345.0 1013.75 110 982.5" fill="none" stroke="#f0bc78" stroke-width="1"/>
+<path d="M 690 1045.0 Q 345.0 1076.25 110 1107.5" fill="none" stroke="#f0bc78" stroke-width="1"/>
+<path d="M 690 1045.0 Q 345.0 1138.75 110 1232.5" fill="none" stroke="#f0bc78" stroke-width="1"/>
+<path d="M 1320 1045.0 Q 1467.5 1013.75 1505 982.5" fill="none" stroke="#bba5f4" stroke-width="1"/>
+<path d="M 1320 1045.0 Q 1467.5 1076.25 1505 1107.5" fill="none" stroke="#bba5f4" stroke-width="1"/>
+<circle cx="690" cy="507.5" r="30" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
+<circle cx="690" cy="507.5" r="9" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
+<text x="690" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">SCOPE</text>
+<text x="690" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">3 checks</text>
+<circle cx="110" cy="382.5" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
+<circle cx="110" cy="382.5" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="354.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">target_commit</text>
+</a>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="386.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">target commit</text>
+</a>
+<circle cx="110" cy="507.5" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
+<circle cx="110" cy="507.5" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="479.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">scope_source</text>
+</a>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="511.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">scope source</text>
+</a>
+<circle cx="110" cy="632.5" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
+<circle cx="110" cy="632.5" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="604.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">configuration_evidence</text>
+</a>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="636.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">configuration evidence</text>
+</a>
+<circle cx="1320" cy="507.5" r="30" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1320" cy="507.5" r="9" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<text x="1320" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">REACHABILITY</text>
+<text x="1320" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">1 checks</text>
+<circle cx="1505" cy="507.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1505" cy="507.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="1531" y="479.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">external_actor_reachability</text>
+</a>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="1531" y="511.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">external actor reachability</text>
+</a>
+<circle cx="690" cy="1045.0" r="30" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
+<circle cx="690" cy="1045.0" r="9" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
+<text x="690" y="967.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">REPRODUCTION</text>
+<text x="690" y="1090.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">4 checks</text>
+<circle cx="110" cy="857.5" r="11" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
+<circle cx="110" cy="857.5" r="4" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="829.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">green_test</text>
+</a>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="861.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">green test</text>
+</a>
+<circle cx="110" cy="982.5" r="11" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
+<circle cx="110" cy="982.5" r="4" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="954.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">red_test</text>
+</a>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="986.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">red test</text>
+</a>
+<circle cx="110" cy="1107.5" r="11" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
+<circle cx="110" cy="1107.5" r="4" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="1079.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">branch_reached</text>
+</a>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="1111.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">branch reached</text>
+</a>
+<circle cx="110" cy="1232.5" r="11" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
+<circle cx="110" cy="1232.5" r="4" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="1204.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">independent_oracle</text>
+</a>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="136" y="1236.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">independent oracle</text>
+</a>
+<circle cx="1320" cy="1045.0" r="30" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
+<circle cx="1320" cy="1045.0" r="9" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
+<text x="1320" y="967.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">IMPACT</text>
+<text x="1320" y="1090.0" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">2 checks</text>
+<circle cx="1505" cy="982.5" r="11" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
+<circle cx="1505" cy="982.5" r="4" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="1531" y="954.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">production_equivalent</text>
+</a>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="1531" y="986.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">production equivalent</text>
+</a>
+<circle cx="1505" cy="1107.5" r="11" fill="#0e1726" stroke="#bba5f4" stroke-width="3"/>
+<circle cx="1505" cy="1107.5" r="4" fill="#bba5f4" stroke="#bba5f4" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="1531" y="1079.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">impact_evidence</text>
+</a>
+<a href="https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py">
+<text x="1531" y="1111.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">impact evidence</text>
+</a>
+<path d="M 70 1347 Q 1050.0 1347.0 2030 1347" fill="none" stroke="#526681" stroke-width="1"/>
+<text x="73" y="1365" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Large nodes: groups. Small nodes: indexed checks. Colors identify groups, not pass or fail.</text>
+<text x="73" y="1402" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Ten required fields in a presence gate. Nonempty evidence still requires human validation.</text>
+</svg>

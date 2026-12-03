@@ -4,6 +4,18 @@ An evidence-first workflow for AI-assisted smart contract review. The agent read
 
 This is a **research tool**, not an automated vulnerability detector or a claim that any protocol has a bug.
 
+## Boundary graph
+
+![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
+
+The graph organizes 10 required fields into 4 groups. Colors identify groups, not outcomes. Gray connections show index membership.
+
+Ten required fields in a presence gate. Nonempty evidence still requires human validation.
+
+Download: [PNG](docs/assets/boundary-matrix-graph.png?raw=true) · [SVG](docs/assets/boundary-matrix-graph.svg?raw=true) · [Obsidian Canvas](docs/assets/boundary-matrix-graph.canvas?raw=true) · [JSON source](docs/assets/boundary-matrix-graph.json?raw=true) · [All formats ZIP](docs/assets/boundary-matrix-graph.zip?raw=true)
+
+Layout inspired by [Sera5imSec's boundary matrix graph](https://github.com/Sera5imSec/eks-boundary-matrix-ci/blob/main/docs/assets/boundary-matrix-graph.png).
+
 ## What the agent does
 
 1. Fixes the target commit, in-scope contracts, deployment configuration, and trust assumptions.

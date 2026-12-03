@@ -1,0 +1,253 @@
+{
+  "nodes": [
+    {
+      "id": "index",
+      "type": "text",
+      "x": 875,
+      "y": 168,
+      "width": 280,
+      "height": 100,
+      "text": "# Solidity Audit Agent\nSource snapshot `208bcda419c014bd05f89d2173aa418c65ffb171`"
+    },
+    {
+      "id": "group-SCOPE",
+      "type": "text",
+      "x": 540,
+      "y": 442.5,
+      "width": 300,
+      "height": 125,
+      "color": "1",
+      "text": "## SCOPE\n3 required fields"
+    },
+    {
+      "id": "case-target_commit",
+      "type": "text",
+      "x": 135,
+      "y": 352.5,
+      "width": 400,
+      "height": 115,
+      "color": "1",
+      "text": "### target_commit\ntarget commit\n\nRequired nonempty field. Evidence validity still needs human review.\n\n[Source](https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py)"
+    },
+    {
+      "id": "case-scope_source",
+      "type": "text",
+      "x": 135,
+      "y": 477.5,
+      "width": 400,
+      "height": 115,
+      "color": "1",
+      "text": "### scope_source\nscope source\n\nRequired nonempty field. Evidence validity still needs human review.\n\n[Source](https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py)"
+    },
+    {
+      "id": "case-configuration_evidence",
+      "type": "text",
+      "x": 135,
+      "y": 602.5,
+      "width": 400,
+      "height": 115,
+      "color": "1",
+      "text": "### configuration_evidence\nconfiguration evidence\n\nRequired nonempty field. Evidence validity still needs human review.\n\n[Source](https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py)"
+    },
+    {
+      "id": "group-REACHABILITY",
+      "type": "text",
+      "x": 1170,
+      "y": 442.5,
+      "width": 300,
+      "height": 125,
+      "color": "2",
+      "text": "## REACHABILITY\n1 required fields"
+    },
+    {
+      "id": "case-external_actor_reachability",
+      "type": "text",
+      "x": 1530,
+      "y": 477.5,
+      "width": 455,
+      "height": 115,
+      "color": "2",
+      "text": "### external_actor_reachability\nexternal actor reachability\n\nRequired nonempty field. Evidence validity still needs human review.\n\n[Source](https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py)"
+    },
+    {
+      "id": "group-REPRODUCTION",
+      "type": "text",
+      "x": 540,
+      "y": 980.0,
+      "width": 300,
+      "height": 125,
+      "color": "3",
+      "text": "## REPRODUCTION\n4 required fields"
+    },
+    {
+      "id": "case-green_test",
+      "type": "text",
+      "x": 135,
+      "y": 827.5,
+      "width": 400,
+      "height": 115,
+      "color": "3",
+      "text": "### green_test\ngreen test\n\nRequired nonempty field. Evidence validity still needs human review.\n\n[Source](https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py)"
+    },
+    {
+      "id": "case-red_test",
+      "type": "text",
+      "x": 135,
+      "y": 952.5,
+      "width": 400,
+      "height": 115,
+      "color": "3",
+      "text": "### red_test\nred test\n\nRequired nonempty field. Evidence validity still needs human review.\n\n[Source](https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py)"
+    },
+    {
+      "id": "case-branch_reached",
+      "type": "text",
+      "x": 135,
+      "y": 1077.5,
+      "width": 400,
+      "height": 115,
+      "color": "3",
+      "text": "### branch_reached\nbranch reached\n\nRequired nonempty field. Evidence validity still needs human review.\n\n[Source](https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py)"
+    },
+    {
+      "id": "case-independent_oracle",
+      "type": "text",
+      "x": 135,
+      "y": 1202.5,
+      "width": 400,
+      "height": 115,
+      "color": "3",
+      "text": "### independent_oracle\nindependent oracle\n\nRequired nonempty field. Evidence validity still needs human review.\n\n[Source](https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py)"
+    },
+    {
+      "id": "group-IMPACT",
+      "type": "text",
+      "x": 1170,
+      "y": 980.0,
+      "width": 300,
+      "height": 125,
+      "color": "4",
+      "text": "## IMPACT\n2 required fields"
+    },
+    {
+      "id": "case-production_equivalent",
+      "type": "text",
+      "x": 1530,
+      "y": 952.5,
+      "width": 455,
+      "height": 115,
+      "color": "4",
+      "text": "### production_equivalent\nproduction equivalent\n\nRequired nonempty field. Evidence validity still needs human review.\n\n[Source](https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py)"
+    },
+    {
+      "id": "case-impact_evidence",
+      "type": "text",
+      "x": 1530,
+      "y": 1077.5,
+      "width": 455,
+      "height": 115,
+      "color": "4",
+      "text": "### impact_evidence\nimpact evidence\n\nRequired nonempty field. Evidence validity still needs human review.\n\n[Source](https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py)"
+    }
+  ],
+  "edges": [
+    {
+      "id": "index-group-SCOPE",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-SCOPE",
+      "toSide": "top"
+    },
+    {
+      "id": "group-SCOPE-case-target_commit",
+      "fromNode": "group-SCOPE",
+      "fromSide": "left",
+      "toNode": "case-target_commit",
+      "toSide": "left"
+    },
+    {
+      "id": "group-SCOPE-case-scope_source",
+      "fromNode": "group-SCOPE",
+      "fromSide": "left",
+      "toNode": "case-scope_source",
+      "toSide": "left"
+    },
+    {
+      "id": "group-SCOPE-case-configuration_evidence",
+      "fromNode": "group-SCOPE",
+      "fromSide": "left",
+      "toNode": "case-configuration_evidence",
+      "toSide": "left"
+    },
+    {
+      "id": "index-group-REACHABILITY",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-REACHABILITY",
+      "toSide": "top"
+    },
+    {
+      "id": "group-REACHABILITY-case-external_actor_reachability",
+      "fromNode": "group-REACHABILITY",
+      "fromSide": "right",
+      "toNode": "case-external_actor_reachability",
+      "toSide": "left"
+    },
+    {
+      "id": "index-group-REPRODUCTION",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-REPRODUCTION",
+      "toSide": "top"
+    },
+    {
+      "id": "group-REPRODUCTION-case-green_test",
+      "fromNode": "group-REPRODUCTION",
+      "fromSide": "left",
+      "toNode": "case-green_test",
+      "toSide": "left"
+    },
+    {
+      "id": "group-REPRODUCTION-case-red_test",
+      "fromNode": "group-REPRODUCTION",
+      "fromSide": "left",
+      "toNode": "case-red_test",
+      "toSide": "left"
+    },
+    {
+      "id": "group-REPRODUCTION-case-branch_reached",
+      "fromNode": "group-REPRODUCTION",
+      "fromSide": "left",
+      "toNode": "case-branch_reached",
+      "toSide": "left"
+    },
+    {
+      "id": "group-REPRODUCTION-case-independent_oracle",
+      "fromNode": "group-REPRODUCTION",
+      "fromSide": "left",
+      "toNode": "case-independent_oracle",
+      "toSide": "left"
+    },
+    {
+      "id": "index-group-IMPACT",
+      "fromNode": "index",
+      "fromSide": "bottom",
+      "toNode": "group-IMPACT",
+      "toSide": "top"
+    },
+    {
+      "id": "group-IMPACT-case-production_equivalent",
+      "fromNode": "group-IMPACT",
+      "fromSide": "right",
+      "toNode": "case-production_equivalent",
+      "toSide": "left"
+    },
+    {
+      "id": "group-IMPACT-case-impact_evidence",
+      "fromNode": "group-IMPACT",
+      "fromSide": "right",
+      "toNode": "case-impact_evidence",
+      "toSide": "left"
+    }
+  ]
+}

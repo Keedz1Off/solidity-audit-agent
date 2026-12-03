@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "repository": "Keedz1Off/solidity-audit-agent",
+  "source_commit": "208bcda419c014bd05f89d2173aa418c65ffb171",
+  "title": "Solidity Audit Agent",
+  "kind": "required fields",
+  "scope": "Ten required fields in a presence gate. Nonempty evidence still requires human validation.",
+  "group_count": 4,
+  "node_count": 10,
+  "legend": "Group colors do not encode pass/fail. Connections represent index membership, not runtime calls.",
+  "groups": [
+    {
+      "id": "SCOPE",
+      "color": "#60c9eb",
+      "nodes": [
+        {
+          "id": "target_commit",
+          "label": "target commit",
+          "details": "Required nonempty field. Evidence validity still needs human review.",
+          "source_path": "evidence_gate.py",
+          "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
+          "source_record": {
+            "required_field": "target_commit"
+          }
+        },
+        {
+          "id": "scope_source",
+          "label": "scope source",
+          "details": "Required nonempty field. Evidence validity still needs human review.",
+          "source_path": "evidence_gate.py",
+          "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
+          "source_record": {
+            "required_field": "scope_source"
+          }
+        },
+        {
+          "id": "configuration_evidence",
+          "label": "configuration evidence",
+          "details": "Required nonempty field. Evidence validity still needs human review.",
+          "source_path": "evidence_gate.py",
+          "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
+          "source_record": {
+            "required_field": "configuration_evidence"
+          }
+        }
+      ]
+    },
+    {
+      "id": "REACHABILITY",
+      "color": "#76e5b6",
+      "nodes": [
+        {
+          "id": "external_actor_reachability",
+          "label": "external actor reachability",
+          "details": "Required nonempty field. Evidence validity still needs human review.",
+          "source_path": "evidence_gate.py",
+          "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
+          "source_record": {
+            "required_field": "external_actor_reachability"
+          }
+        }
+      ]
+    },
+    {
+      "id": "REPRODUCTION",
+      "color": "#f0bc78",
+      "nodes": [
+        {
+          "id": "green_test",
+          "label": "green test",
+          "details": "Required nonempty field. Evidence validity still needs human review.",
+          "source_path": "evidence_gate.py",
+          "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
+          "source_record": {
+            "required_field": "green_test"
+          }
+        },
+        {
+          "id": "red_test",
+          "label": "red test",
+          "details": "Required nonempty field. Evidence validity still needs human review.",
+          "source_path": "evidence_gate.py",
+          "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
+          "source_record": {
+            "required_field": "red_test"
+          }
+        },
+        {
+          "id": "branch_reached",
+          "label": "branch reached",
+          "details": "Required nonempty field. Evidence validity still needs human review.",
+          "source_path": "evidence_gate.py",
+          "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
+          "source_record": {
+            "required_field": "branch_reached"
+          }
+        },
+        {
+          "id": "independent_oracle",
+          "label": "independent oracle",
+          "details": "Required nonempty field. Evidence validity still needs human review.",
+          "source_path": "evidence_gate.py",
+          "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
+          "source_record": {
+            "required_field": "independent_oracle"
+          }
+        }
+      ]
+    },
+    {
+      "id": "IMPACT",
+      "color": "#bba5f4",
+      "nodes": [
+        {
+          "id": "production_equivalent",
+          "label": "production equivalent",
+          "details": "Required nonempty field. Evidence validity still needs human review.",
+          "source_path": "evidence_gate.py",
+          "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
+          "source_record": {
+            "required_field": "production_equivalent"
+          }
+        },
+        {
+          "id": "impact_evidence",
+          "label": "impact evidence",
+          "details": "Required nonempty field. Evidence validity still needs human review.",
+          "source_path": "evidence_gate.py",
+          "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
+          "source_record": {
+            "required_field": "impact_evidence"
+          }
+        }
+      ]
+    }
+  ]
+}
