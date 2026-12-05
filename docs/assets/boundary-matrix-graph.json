@@ -1,17 +1,17 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "repository": "Keedz1Off/solidity-audit-agent",
   "source_commit": "208bcda419c014bd05f89d2173aa418c65ffb171",
   "title": "Solidity Audit Agent",
   "kind": "required fields",
   "scope": "Ten required fields in a presence gate. Nonempty evidence still requires human validation.",
-  "group_count": 4,
-  "node_count": 10,
-  "legend": "Group colors do not encode pass/fail. Connections represent index membership, not runtime calls.",
+  "view": "rule_scenarios",
+  "presentation_updated": "2026-12-05",
+  "repository_url": "https://github.com/Keedz1Off/solidity-audit-agent",
+  "legend": "Green = normal scenario; pink = negative scenario. Kind is independent of outcome. Dashed = planned/not executed. Gray containers = sections.",
   "groups": [
     {
       "id": "SCOPE",
-      "color": "#60c9eb",
       "nodes": [
         {
           "id": "target_commit",
@@ -21,7 +21,40 @@
           "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
           "source_record": {
             "required_field": "target_commit"
-          }
+          },
+          "rule": "Required nonempty field. Evidence validity still needs human review.",
+          "outcome": "Наличие проверки в исходном коде; не новый результат запуска.",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "target_commit-N",
+              "kind": "normal",
+              "label": "Поле target_commit заполнено",
+              "state": "source_review",
+              "expected": "Поле проходит проверку наличия; смысл доказательства проверяет человек.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            },
+            {
+              "id": "target_commit-X",
+              "kind": "negative",
+              "label": "Поле target_commit отсутствует или пусто",
+              "state": "source_review",
+              "expected": "Presence gate не допускает неполную запись к report_ready.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            }
+          ]
         },
         {
           "id": "scope_source",
@@ -31,7 +64,40 @@
           "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
           "source_record": {
             "required_field": "scope_source"
-          }
+          },
+          "rule": "Required nonempty field. Evidence validity still needs human review.",
+          "outcome": "Наличие проверки в исходном коде; не новый результат запуска.",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "scope_source-N",
+              "kind": "normal",
+              "label": "Поле scope_source заполнено",
+              "state": "source_review",
+              "expected": "Поле проходит проверку наличия; смысл доказательства проверяет человек.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            },
+            {
+              "id": "scope_source-X",
+              "kind": "negative",
+              "label": "Поле scope_source отсутствует или пусто",
+              "state": "source_review",
+              "expected": "Presence gate не допускает неполную запись к report_ready.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            }
+          ]
         },
         {
           "id": "configuration_evidence",
@@ -41,13 +107,45 @@
           "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
           "source_record": {
             "required_field": "configuration_evidence"
-          }
+          },
+          "rule": "Required nonempty field. Evidence validity still needs human review.",
+          "outcome": "Наличие проверки в исходном коде; не новый результат запуска.",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "configuration_evidence-N",
+              "kind": "normal",
+              "label": "Поле configuration_evidence заполнено",
+              "state": "source_review",
+              "expected": "Поле проходит проверку наличия; смысл доказательства проверяет человек.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            },
+            {
+              "id": "configuration_evidence-X",
+              "kind": "negative",
+              "label": "Поле configuration_evidence отсутствует или пусто",
+              "state": "source_review",
+              "expected": "Presence gate не допускает неполную запись к report_ready.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            }
+          ]
         }
       ]
     },
     {
       "id": "REACHABILITY",
-      "color": "#76e5b6",
       "nodes": [
         {
           "id": "external_actor_reachability",
@@ -57,13 +155,45 @@
           "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
           "source_record": {
             "required_field": "external_actor_reachability"
-          }
+          },
+          "rule": "Required nonempty field. Evidence validity still needs human review.",
+          "outcome": "Наличие проверки в исходном коде; не новый результат запуска.",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "external_actor_reachability-N",
+              "kind": "normal",
+              "label": "Поле external_actor_reachability заполнено",
+              "state": "source_review",
+              "expected": "Поле проходит проверку наличия; смысл доказательства проверяет человек.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            },
+            {
+              "id": "external_actor_reachability-X",
+              "kind": "negative",
+              "label": "Поле external_actor_reachability отсутствует или пусто",
+              "state": "source_review",
+              "expected": "Presence gate не допускает неполную запись к report_ready.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            }
+          ]
         }
       ]
     },
     {
       "id": "REPRODUCTION",
-      "color": "#f0bc78",
       "nodes": [
         {
           "id": "green_test",
@@ -73,7 +203,40 @@
           "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
           "source_record": {
             "required_field": "green_test"
-          }
+          },
+          "rule": "Required nonempty field. Evidence validity still needs human review.",
+          "outcome": "Наличие проверки в исходном коде; не новый результат запуска.",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "green_test-N",
+              "kind": "normal",
+              "label": "Поле green_test заполнено",
+              "state": "source_review",
+              "expected": "Поле проходит проверку наличия; смысл доказательства проверяет человек.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            },
+            {
+              "id": "green_test-X",
+              "kind": "negative",
+              "label": "Поле green_test отсутствует или пусто",
+              "state": "source_review",
+              "expected": "Presence gate не допускает неполную запись к report_ready.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            }
+          ]
         },
         {
           "id": "red_test",
@@ -83,7 +246,40 @@
           "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
           "source_record": {
             "required_field": "red_test"
-          }
+          },
+          "rule": "Required nonempty field. Evidence validity still needs human review.",
+          "outcome": "Наличие проверки в исходном коде; не новый результат запуска.",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "red_test-N",
+              "kind": "normal",
+              "label": "Поле red_test заполнено",
+              "state": "source_review",
+              "expected": "Поле проходит проверку наличия; смысл доказательства проверяет человек.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            },
+            {
+              "id": "red_test-X",
+              "kind": "negative",
+              "label": "Поле red_test отсутствует или пусто",
+              "state": "source_review",
+              "expected": "Presence gate не допускает неполную запись к report_ready.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            }
+          ]
         },
         {
           "id": "branch_reached",
@@ -93,7 +289,40 @@
           "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
           "source_record": {
             "required_field": "branch_reached"
-          }
+          },
+          "rule": "Required nonempty field. Evidence validity still needs human review.",
+          "outcome": "Наличие проверки в исходном коде; не новый результат запуска.",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "branch_reached-N",
+              "kind": "normal",
+              "label": "Поле branch_reached заполнено",
+              "state": "source_review",
+              "expected": "Поле проходит проверку наличия; смысл доказательства проверяет человек.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            },
+            {
+              "id": "branch_reached-X",
+              "kind": "negative",
+              "label": "Поле branch_reached отсутствует или пусто",
+              "state": "source_review",
+              "expected": "Presence gate не допускает неполную запись к report_ready.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            }
+          ]
         },
         {
           "id": "independent_oracle",
@@ -103,13 +332,45 @@
           "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
           "source_record": {
             "required_field": "independent_oracle"
-          }
+          },
+          "rule": "Required nonempty field. Evidence validity still needs human review.",
+          "outcome": "Наличие проверки в исходном коде; не новый результат запуска.",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "independent_oracle-N",
+              "kind": "normal",
+              "label": "Поле independent_oracle заполнено",
+              "state": "source_review",
+              "expected": "Поле проходит проверку наличия; смысл доказательства проверяет человек.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            },
+            {
+              "id": "independent_oracle-X",
+              "kind": "negative",
+              "label": "Поле independent_oracle отсутствует или пусто",
+              "state": "source_review",
+              "expected": "Presence gate не допускает неполную запись к report_ready.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            }
+          ]
         }
       ]
     },
     {
       "id": "IMPACT",
-      "color": "#bba5f4",
       "nodes": [
         {
           "id": "production_equivalent",
@@ -119,7 +380,40 @@
           "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
           "source_record": {
             "required_field": "production_equivalent"
-          }
+          },
+          "rule": "Required nonempty field. Evidence validity still needs human review.",
+          "outcome": "Наличие проверки в исходном коде; не новый результат запуска.",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "production_equivalent-N",
+              "kind": "normal",
+              "label": "Поле production_equivalent заполнено",
+              "state": "source_review",
+              "expected": "Поле проходит проверку наличия; смысл доказательства проверяет человек.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            },
+            {
+              "id": "production_equivalent-X",
+              "kind": "negative",
+              "label": "Поле production_equivalent отсутствует или пусто",
+              "state": "source_review",
+              "expected": "Presence gate не допускает неполную запись к report_ready.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            }
+          ]
         },
         {
           "id": "impact_evidence",
@@ -129,9 +423,45 @@
           "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py",
           "source_record": {
             "required_field": "impact_evidence"
-          }
+          },
+          "rule": "Required nonempty field. Evidence validity still needs human review.",
+          "outcome": "Наличие проверки в исходном коде; не новый результат запуска.",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "impact_evidence-N",
+              "kind": "normal",
+              "label": "Поле impact_evidence заполнено",
+              "state": "source_review",
+              "expected": "Поле проходит проверку наличия; смысл доказательства проверяет человек.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            },
+            {
+              "id": "impact_evidence-X",
+              "kind": "negative",
+              "label": "Поле impact_evidence отсутствует или пусто",
+              "state": "source_review",
+              "expected": "Presence gate не допускает неполную запись к report_ready.",
+              "result": "see_source_record",
+              "evidence": [
+                {
+                  "url": "https://github.com/Keedz1Off/solidity-audit-agent/blob/208bcda419c014bd05f89d2173aa418c65ffb171/evidence_gate.py"
+                }
+              ],
+              "result_note": "Проверка наличия поля следует из evidence_gate.py. Значение доказательства требует человеческой проверки; новый прогон этой ветки не заявлен."
+            }
+          ]
         }
       ]
     }
-  ]
+  ],
+  "catalog_sha256": "cd1c22f2b057d8b30dd802d323321d927309c0595c1fa2d82abb453c960cd381",
+  "rule_count": 10,
+  "scenario_view_count": 20
 }

@@ -8,7 +8,7 @@ This is a **research tool**, not an automated vulnerability detector or a claim 
 
 ![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
 
-The graph organizes 10 required fields into 4 groups. Colors identify groups, not outcomes. Gray connections show index membership.
+Green branches are normal scenarios; pink branches are negative scenarios. Colors encode scenario kind, not pass/fail. Dashed / PLANNED branches have no confirmed execution. Outcomes and evidence states are written separately. Sections remain labeled; edges show membership, not runtime calls.
 
 Ten required fields in a presence gate. Nonempty evidence still requires human validation.
 
@@ -47,3 +47,12 @@ Local red tests can be misleading: an impossible token configuration, a privileg
 
 The JSON fields are evidence declarations, not cryptographic proofs. `report_ready` means the fields are populated, not that the underlying evidence is true. A human reviewer still needs to inspect the linked source lines, deployment data, test logs, and impact. The tool never sends transactions or reports.
 
+<!-- scenario-graph-guide -->
+## Как читать обновлённый граф
+
+Зелёный — обычный сценарий; розовый — отрицательный. Цвет обозначает тип сценария, а не результат. Пунктир / ПЛАН — запуск не подтверждён. Результат и вид подтверждения указаны отдельно; ссылки ведут к исходным строкам и evidence.
+
+[Полный разбор правил и сценариев](GRAPH.md). В Obsidian открой скачанный `.canvas`: узлы можно перемещать без плагинов.
+
+The view may include planned counterparts. Two branches per card do not mean two executed tests; original row counts, measurements and CI scope are unchanged.
+<!-- /scenario-graph-guide -->
